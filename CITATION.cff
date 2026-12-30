@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite the paper below."
+title: "LuxIA"
+type: software
+license: AGPL-3.0-or-later
+repository-code: "https://github.com/smilies-polito/Luxia"
+authors:
+  - family-names: "Melendez Carmona"
+    given-names: "Tzamn"
+  - family-names: "Abrate"
+    given-names: "Marco P."
+preferred-citation:
+  type: article
+  title: "LuxIA: A Lightweight Unitary Matrix-Based Framework Built on an Iterative Algorithm for Photonic Neural Network Training"
+  authors:
+    - family-names: "Melendez Carmona"
+      given-names: "Tzamn"
+    - family-names: "Marchesin"
+      given-names: "Federico"
+    - family-names: "Abrate"
+      given-names: "Marco P."
+    - family-names: "Bienstman"
+      given-names: "Peter"
+    - family-names: "Di Carlo"
+      given-names: "Stefano"
+    - family-names: "Savino"
+      given-names: "Alessandro"
+  journal: "IEEE Transactions on Computers"
+  volume: 75
+  issue: 8
+  year: 2026
+  start: 2885
+  end: 2899
+  doi: "10.1109/TC.2026.3698750"
