@@ -18,11 +18,11 @@ authors = [
 ]
 description = "Photonic neural networks"
 readme = "README.md"
-license = { text = "MIT" }
+license = { text = "AGPL-3.0" }
 classifiers = [
   "Development Status :: 3 - Alpha",
   "Intended Audience :: Science/Research",
-  "License :: OSI Approved :: MIT License",
+  "License :: OSI Approved :: GNU Affero General Public License v3",
   "Operating System :: OS Independent",
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3 :: Only",
